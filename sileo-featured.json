@@ -8,6 +8,12 @@
       "title": "VidGrab",
       "package": "com.t4mag0.vidgrab",
       "hideShadow": false
+    },
+    {
+      "url": "https://iamjhe08.github.io/repo/depictions/screenshots/sevenfold-featured.jpg",
+      "title": "Sevenfold",
+      "package": "com.t4mag0.sevenfold",
+      "hideShadow": false
     }
   ]
 }

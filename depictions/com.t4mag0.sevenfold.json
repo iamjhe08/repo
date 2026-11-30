@@ -1,0 +1,100 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "headerImage": "https://iamjhe08.github.io/repo/depictions/screenshots/sevenfold-banner.jpg",
+  "tintColor": "#FF9F0A",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 12,
+          "itemSize": "{200,372}",
+          "screenshots": [
+            {
+              "url": "https://iamjhe08.github.io/repo/depictions/screenshots/sevenfold-1.jpg",
+              "accessibilityText": "Apps"
+            },
+            {
+              "url": "https://iamjhe08.github.io/repo/depictions/screenshots/sevenfold-2.jpg",
+              "accessibilityText": "Certificates"
+            },
+            {
+              "url": "https://iamjhe08.github.io/repo/depictions/screenshots/sevenfold-3.jpg",
+              "accessibilityText": "History"
+            },
+            {
+              "url": "https://iamjhe08.github.io/repo/depictions/screenshots/sevenfold-4.jpg",
+              "accessibilityText": "Settings"
+            },
+            {
+              "url": "https://iamjhe08.github.io/repo/depictions/screenshots/sevenfold-5.jpg",
+              "accessibilityText": "Notifications"
+            },
+            {
+              "url": "https://iamjhe08.github.io/repo/depictions/screenshots/sevenfold-6.jpg",
+              "accessibilityText": "Diagnostics"
+            },
+            {
+              "url": "https://iamjhe08.github.io/repo/depictions/screenshots/sevenfold-7.jpg",
+              "accessibilityText": "Language"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Sevenfold keeps your sideloaded apps signed using your own Apple ID. It renews signatures before they expire, on the schedule you set, even while your iPhone is locked. No computer or paid developer account needed.\n\n**Signing**\n- Scheduled automatic signing with your own days and times\n- Optional conditions: Wi-Fi only, charging only, Low Power Mode\n- Signs even while your iPhone is locked\n- Automatic retries every 30 minutes, up to three attempts\n- Parallel signing for up to three apps\n- Install .ipa files straight from Files or a URL\n\n**Account & certificates**\n- App ID tracker for free Apple accounts (10 per week)\n- See both certificate slots, registered devices and expiry dates\n- Share a certificate between your iPhones\n- Two-factor authentication, credentials kept in the keychain\n\n**Reliability**\n- Automatic fallback between anisette servers, or add your own\n- Lock-screen notifications for results and apps about to expire\n- Signing history with detailed errors, plus built-in diagnostics\n\n**Interface**\n- Nine languages, including full right-to-left support\n- Native iPad layout\n- Guided first-launch setup"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.0.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Works on",
+          "text": "iOS 15.0 and newer"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Jailbreak",
+          "text": "Rootless and RootHide"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "T4MAG0"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source code",
+          "action": "https://github.com/iamjhe08/Sevenfold"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Also on Havoc",
+          "action": "https://havoc.app/package/sevenfold"
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "1.0.0"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Initial release."
+        }
+      ]
+    }
+  ]
+}

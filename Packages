@@ -487,6 +487,9 @@ Description: Automatic app signing.
 Author: T4MAG0
 Icon: file:///var/jb/Applications/Sevenfold.app/AppIcon60x60@2x.png
 Name: Sevenfold
+Depiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.sevenfold.html
+SileoDepiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.sevenfold.json
+Icon: https://iamjhe08.github.io/repo/icons/com.t4mag0.sevenfold-512.png
 
 Package: com.t4mag0.sevenfold
 Version: 1.0.0
@@ -524,3 +527,6 @@ Description: Automatic app signing.
 Author: T4MAG0
 Icon: file:///Applications/Sevenfold.app/AppIcon60x60@2x.png
 Name: Sevenfold
+Depiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.sevenfold.html
+SileoDepiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.sevenfold.json
+Icon: https://iamjhe08.github.io/repo/icons/com.t4mag0.sevenfold-512.png
