@@ -452,3 +452,75 @@ MD5sum: 75a59033629342b02ee8e6d737d77710
 SHA1: e126d1aa78948343ab16a9586bc4b65c2d667040
 SHA256: 31109678abde436d38b9dae9dad24eb353ef0e285d946cfa7c4a39d24e31719c
 
+Package: com.t4mag0.sevenfold
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: T4MAG0
+Depends: firmware (>= 15.0), uikittools
+Filename: debs/com.t4mag0.sevenfold_1.0.0_iphoneos-arm64.deb
+Size: 1073608
+MD5sum: a006a00713ea36a17d20345e5a642571
+SHA1: 4f47b2e7f685ad752158987cc1e9e01e155949dc
+SHA256: a46a8cdbc5cc641e54aa1b94ed809eb7a2b0e96bec7872eef344f695dbaa68f4
+Section: Applications
+Description: Automatic app signing.
+ Sevenfold automates the signing of your sideloaded apps using your personal
+ Apple ID. Keep your apps signed with scheduled automatic renewals,
+ configurable conditions, and background signing—even while your device is
+ locked.
+ .
+ Features
+  • Automatic Signing — Schedule signing tasks with configurable Wi-Fi,
+    charging, and retry options.
+  • Batch Signing — Sign up to three apps simultaneously.
+  • Direct IPA Installation — Install .ipa files directly through Sevenfold.
+  • App ID Tracking — Monitor App ID usage for free Apple ID accounts.
+  • Shared Certificate — Use a single signing certificate across your devices.
+  • Server Fallback — Automatic fallback to an alternative sign-in server
+    when needed.
+  • Multilingual Support — Available in nine languages.
+  • Native iPad Support — Optimized interface designed for iPad.
+ .
+ Requirements
+  • iOS 15 or later
+  • Rootless or RootHide jailbreak
+Author: T4MAG0
+Icon: file:///var/jb/Applications/Sevenfold.app/AppIcon60x60@2x.png
+Name: Sevenfold
+
+Package: com.t4mag0.sevenfold
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: T4MAG0
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), uikittools
+Filename: debs/com.t4mag0.sevenfold_1.0.0_iphoneos-arm64e.deb
+Size: 1073212
+MD5sum: 7ebef3352b8a20a89aa74dc005005e81
+SHA1: 690817d2c6403c34abe838a184c71f4c00647895
+SHA256: 79db402fbeb3f543fbcae7858303959789e43a3abdb414d129ebd19ea5909d0e
+Section: Applications
+Description: Automatic app signing.
+ Sevenfold automates the signing of your sideloaded apps using your personal
+ Apple ID. Keep your apps signed with scheduled automatic renewals,
+ configurable conditions, and background signing—even while your device is
+ locked.
+ .
+ Features
+  • Automatic Signing — Schedule signing tasks with configurable Wi-Fi,
+    charging, and retry options.
+  • Batch Signing — Sign up to three apps simultaneously.
+  • Direct IPA Installation — Install .ipa files directly through Sevenfold.
+  • App ID Tracking — Monitor App ID usage for free Apple ID accounts.
+  • Shared Certificate — Use a single signing certificate across your devices.
+  • Server Fallback — Automatic fallback to an alternative sign-in server
+    when needed.
+  • Multilingual Support — Available in nine languages.
+  • Native iPad Support — Optimized interface designed for iPad.
+ .
+ Requirements
+  • iOS 15 or later
+  • Rootless or RootHide jailbreak
+Author: T4MAG0
+Icon: file:///Applications/Sevenfold.app/AppIcon60x60@2x.png
+Name: Sevenfold

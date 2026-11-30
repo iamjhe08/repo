@@ -7,17 +7,17 @@ Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Free and open source tweaks by T4MAG0.
 MD5Sum:
- 6eeb4100b4aa369795fec6d89047497f 20624 Packages
- e779de59d369e1555cd8b3fb8891b070 3507 Packages.bz2
- 0b13dc96caf627184149e816ff0f25a1 3322 Packages.gz
- 0a66ab856c12291b70e7f26ae4706328 3028 Packages.xz
+ 2a370f51cc1f039b1eb6129f9f6b14ba 23617 Packages
+ 6fa888853626250af2b4015b769bc8d5 4444 Packages.bz2
+ 2a2d9b5107d5cebf2e73525232929c5b 4206 Packages.gz
+ 7ffb042386572f214f431d53cc48b3fa 3832 Packages.xz
 SHA1:
- 40ed1ae6a8b6983f67e06f52dd8f40ad4ac3b74c 20624 Packages
- 21ad2c53ca360d2aba5a6d8063f1d89a07c576fb 3507 Packages.bz2
- f38b7582fa839f071f9d9423d100656926b8e8ce 3322 Packages.gz
- 35bef69a6eaae9610600df1a02da643e7b30afaa 3028 Packages.xz
+ c6c4aff35da5efbf1c04064dc646049f4098b12e 23617 Packages
+ 50e5281cab40772dc4e0f0ae0c49f54ff2279b53 4444 Packages.bz2
+ 21acf8d9a8fd3ba001dc546e9ab98c932227cdcb 4206 Packages.gz
+ ab323ff2ba20cef58cc5297b9e79a1cdb2471b0e 3832 Packages.xz
 SHA256:
- fd6a7d2b62dadfabab2f41bbdfeeba9840e5d8e429477004fa7bb6eaa0aef2e8 20624 Packages
- 476d03723c9ab2dba5f362de3efc5d9b9b4817dd91ccbc55299535b2554d4747 3507 Packages.bz2
- 6fe6af3b1f1e4e47b4239bccf96d15965886c5905d4241689ce6261ddab91b13 3322 Packages.gz
- 0d07d5761c3a0c6d800bac165dd6986f69f4ed19c6e61649ee583efa6dc0a660 3028 Packages.xz
+ 48805f964f4dc35c95b7b5cd3bc6086bf24e353996ed5af669c05f8ec8421ca0 23617 Packages
+ b06ca53fc142db3bf4281fe423910ee2c5e9eeb5e0db5fce73aa7bfc60870422 4444 Packages.bz2
+ ac151cbbe7433b841713e9de7ecc2188325dc37eb2eb95cb1b0b220bda927ca0 4206 Packages.gz
+ 18ab32ee04a77904a104126f00d3d41afbdf9275ce977347cff6ca616fced8bb 3832 Packages.xz
