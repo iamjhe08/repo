@@ -121,10 +121,10 @@ Architecture: iphoneos-arm
 Version: 2.0.0
 Installed-Size: 2336
 Filename: debs/com.t4mag0.safarimodernizer_2.0.0_iphoneos-arm.deb
-Size: 266786
-MD5sum: edb9e2c1dd947e99f1e7a59b4297d07b
-SHA1: 3e6c70a9e18c3676a76922e895dd78fee0ab3a18
-SHA256: 5403951b975cbb310cc9cc3c1a016a352d23c300ec1bf9f88cd623aee908635c
+Size: 266596
+MD5sum: 6d77000fc7750d499505b4da53601bc2
+SHA1: 6ac7a780ce931e9f52923f184bea08868b90060e
+SHA256: 10cf6a5554ba6de51e52c33d1b238c507b9879a016f578dd9d92711614582d9f
 Depiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.html
 SileoDepiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.json
 Icon: https://iamjhe08.github.io/repo/CydiaIcon.png
@@ -140,10 +140,10 @@ Architecture: iphoneos-arm64
 Version: 2.0.0
 Installed-Size: 2336
 Filename: debs/com.t4mag0.safarimodernizer_2.0.0_iphoneos-arm64.deb
-Size: 266502
-MD5sum: da1d643eaf36f38ca396d7052bcded50
-SHA1: cb7f2231b35932b55feafacc80726d74a300fc1d
-SHA256: f2b2186235714a08b80945e3f367f06bc0b921450eb6ea073596a62f1f5744e0
+Size: 266834
+MD5sum: a8eb289816d5cfcb0607728bd80690a8
+SHA1: 1895f0ff34df04eaf1ba114ad177f6b90b5b9ccf
+SHA256: d1a8c80ca7925b1c204d05ef4b222ce28bfe9ce8bfc7b7bac1455cb634124af4
 Depiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.html
 SileoDepiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.json
 Icon: https://iamjhe08.github.io/repo/CydiaIcon.png
@@ -158,10 +158,10 @@ Author: T4MAG0
 Section: Tweaks
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
 Filename: debs/com.t4mag0.safarimodernizer_2.0.0_iphoneos-arm64e.deb
-Size: 266754
-MD5sum: 7607b9b18fa00bb22881c5ee57fc5651
-SHA1: c9b3f3ee60016969a57becee61a6f53cfe5f4064
-SHA256: 4c3411d50c0aff0abeb6e43ee35f3a16bdfdb61029e74dd1b3b6f10326237ee8
+Size: 266938
+MD5sum: 52482d1e30a152bf0c24533d242dd4be
+SHA1: 4ca6562494203d253ad20936bef2515b2a119baa
+SHA256: b8bd341711519e9f549556ee4aa913460ef8f72ea3c3c12a36045001b1c2cb08
 Depiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.html
 SileoDepiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.json
 Icon: https://iamjhe08.github.io/repo/CydiaIcon.png
