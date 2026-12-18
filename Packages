@@ -110,6 +110,62 @@ Depiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernize
 SileoDepiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.json
 Icon: https://iamjhe08.github.io/repo/CydiaIcon.png
 
+Package: com.t4mag0.safarimodernizer
+Name: SafariModernizer
+Description: Makes newer websites work and look modern in Safari on iOS 15, 16 and 17. Adds modern JavaScript and web features, rewrites modern CSS, runs sites that need import maps, and identifies as a current Safari so sites send their modern pages. Configure it in Settings > SafariModernizer: pick which sites and apps it covers, the browser ID, and which fixes run.
+Maintainer: T4MAG0
+Author: T4MAG0
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Architecture: iphoneos-arm
+Version: 2.0.0
+Installed-Size: 2336
+Filename: debs/com.t4mag0.safarimodernizer_2.0.0_iphoneos-arm.deb
+Size: 266786
+MD5sum: edb9e2c1dd947e99f1e7a59b4297d07b
+SHA1: 3e6c70a9e18c3676a76922e895dd78fee0ab3a18
+SHA256: 5403951b975cbb310cc9cc3c1a016a352d23c300ec1bf9f88cd623aee908635c
+Depiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.html
+SileoDepiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.json
+Icon: https://iamjhe08.github.io/repo/CydiaIcon.png
+
+Package: com.t4mag0.safarimodernizer
+Name: SafariModernizer
+Description: Makes newer websites work and look modern in Safari on iOS 15, 16 and 17. Adds modern JavaScript and web features, rewrites modern CSS, runs sites that need import maps, and identifies as a current Safari so sites send their modern pages. Configure it in Settings > SafariModernizer: pick which sites and apps it covers, the browser ID, and which fixes run.
+Maintainer: T4MAG0
+Author: T4MAG0
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Architecture: iphoneos-arm64
+Version: 2.0.0
+Installed-Size: 2336
+Filename: debs/com.t4mag0.safarimodernizer_2.0.0_iphoneos-arm64.deb
+Size: 266502
+MD5sum: da1d643eaf36f38ca396d7052bcded50
+SHA1: cb7f2231b35932b55feafacc80726d74a300fc1d
+SHA256: f2b2186235714a08b80945e3f367f06bc0b921450eb6ea073596a62f1f5744e0
+Depiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.html
+SileoDepiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.json
+Icon: https://iamjhe08.github.io/repo/CydiaIcon.png
+
+Package: com.t4mag0.safarimodernizer
+Name: SafariModernizer
+Version: 2.0.0
+Architecture: iphoneos-arm64e
+Description: Makes newer websites work and look modern in Safari on iOS 15, 16 and 17. Adds modern JavaScript and web features, rewrites modern CSS, runs sites that need import maps, and identifies as a current Safari so sites send their modern pages. Configure it in Settings > SafariModernizer: pick which sites and apps it covers, the browser ID, and which fixes run.
+Maintainer: T4MAG0
+Author: T4MAG0
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/com.t4mag0.safarimodernizer_2.0.0_iphoneos-arm64e.deb
+Size: 266754
+MD5sum: 7607b9b18fa00bb22881c5ee57fc5651
+SHA1: c9b3f3ee60016969a57becee61a6f53cfe5f4064
+SHA256: 4c3411d50c0aff0abeb6e43ee35f3a16bdfdb61029e74dd1b3b6f10326237ee8
+Depiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.html
+SileoDepiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.json
+Icon: https://iamjhe08.github.io/repo/CydiaIcon.png
+
 Package: com.t4mag0.vidgrab
 Name: VidGrab
 Version: 1.2.0
