@@ -1,5 +1,5 @@
 Package: com.t4mag0.safarimodernizer
-Name: SafariModernizer
+Name: Safari Modernizer
 Description: Makes newer websites work and look modern in Safari on iOS 15. Adds modern JavaScript and web features, rewrites modern CSS, works around Safari 15 security-policy bugs, runs sites that need import maps, and identifies as Safari 18.6 so sites send their modern pages. Hold two fingers on a page for 2 seconds (or add #smdebug to the address) to open the log and per-site settings.
 Maintainer: T4MAG0
 Author: T4MAG0
@@ -15,10 +15,10 @@ SHA1: ea73f76efd19650eaa4a56c9424220f96a6b6968
 SHA256: adbdacca5b771573b894b7fb0640247979b05804467c701b8d4071c72e7dc6e5
 Depiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.html
 SileoDepiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.json
-Icon: https://iamjhe08.github.io/repo/CydiaIcon.png
+Icon: https://iamjhe08.github.io/repo/icons/com.t4mag0.safarimodernizer-512.png
 
 Package: com.t4mag0.safarimodernizer
-Name: SafariModernizer
+Name: Safari Modernizer
 Description: Makes newer websites work and look modern in Safari on iOS 15. Adds modern JavaScript and web features, rewrites modern CSS, works around Safari 15 security-policy bugs, runs sites that need import maps, and identifies as Safari 18.6 so sites send their modern pages. Hold two fingers on a page for 2 seconds (or add #smdebug to the address) to open the log and per-site settings.
 Maintainer: T4MAG0
 Author: T4MAG0
@@ -34,10 +34,10 @@ SHA1: f116a7cf949d539667454de70a163ec1af0cea3f
 SHA256: fe6de26e4beb39dd3f34b59a95b694e6af4b1755fbb0e26f4a33d92ba2c14cdf
 Depiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.html
 SileoDepiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.json
-Icon: https://iamjhe08.github.io/repo/CydiaIcon.png
+Icon: https://iamjhe08.github.io/repo/icons/com.t4mag0.safarimodernizer-512.png
 
 Package: com.t4mag0.safarimodernizer
-Name: SafariModernizer
+Name: Safari Modernizer
 Version: 1.0.0
 Architecture: iphoneos-arm64e
 Description: Makes newer websites work and look modern in Safari on iOS 15. Adds modern JavaScript and web features, rewrites modern CSS, works around Safari 15 security-policy bugs, runs sites that need import maps, and identifies as Safari 18.6 so sites send their modern pages. Hold two fingers on a page for 2 seconds (or add #smdebug to the address) to open the log and per-site settings.
@@ -52,10 +52,10 @@ SHA1: f8259a9316e203b26fdc01b673493c8a1ff602fb
 SHA256: 06cb0cfc4637d3aaa29dff4ef783c53e4600b257d13a9a0846ff51e09baf562f
 Depiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.html
 SileoDepiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.json
-Icon: https://iamjhe08.github.io/repo/CydiaIcon.png
+Icon: https://iamjhe08.github.io/repo/icons/com.t4mag0.safarimodernizer-512.png
 
 Package: com.t4mag0.safarimodernizer
-Name: SafariModernizer
+Name: Safari Modernizer
 Description: Makes newer websites work and look modern in Safari on iOS 15. Adds modern JavaScript and web features, rewrites modern CSS, works around Safari 15 security-policy bugs, runs sites that need import maps, and identifies as Safari 18.6 so sites send their modern pages. Hold two fingers on a page for 2 seconds (or add #smdebug to the address) to open the log and per-site settings.
 Maintainer: T4MAG0
 Author: T4MAG0
@@ -71,10 +71,10 @@ SHA1: e6186254566e6bd93eb95decffbf1182f3546cb8
 SHA256: b127922ee7d5996533d36fc31555eb35304b1dcced6b229e7ac0d3bd30d85cd5
 Depiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.html
 SileoDepiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.json
-Icon: https://iamjhe08.github.io/repo/CydiaIcon.png
+Icon: https://iamjhe08.github.io/repo/icons/com.t4mag0.safarimodernizer-512.png
 
 Package: com.t4mag0.safarimodernizer
-Name: SafariModernizer
+Name: Safari Modernizer
 Description: Makes newer websites work and look modern in Safari on iOS 15. Adds modern JavaScript and web features, rewrites modern CSS, works around Safari 15 security-policy bugs, runs sites that need import maps, and identifies as Safari 18.6 so sites send their modern pages. Hold two fingers on a page for 2 seconds (or add #smdebug to the address) to open the log and per-site settings.
 Maintainer: T4MAG0
 Author: T4MAG0
@@ -90,10 +90,10 @@ SHA1: 54e31dc44ff0abf0c0b534a58483409ba4efdbd8
 SHA256: 47e8a19b9dbb39b899f3fbd9a71c7da366f637747aae8991bc8b00795f704c85
 Depiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.html
 SileoDepiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.json
-Icon: https://iamjhe08.github.io/repo/CydiaIcon.png
+Icon: https://iamjhe08.github.io/repo/icons/com.t4mag0.safarimodernizer-512.png
 
 Package: com.t4mag0.safarimodernizer
-Name: SafariModernizer
+Name: Safari Modernizer
 Version: 1.0.1
 Architecture: iphoneos-arm64e
 Description: Makes newer websites work and look modern in Safari on iOS 15. Adds modern JavaScript and web features, rewrites modern CSS, works around Safari 15 security-policy bugs, runs sites that need import maps, and identifies as Safari 18.6 so sites send their modern pages. Hold two fingers on a page for 2 seconds (or add #smdebug to the address) to open the log and per-site settings.
@@ -108,10 +108,10 @@ SHA1: 1af4652b42c3ec6977f19385f552d6e86720ae4a
 SHA256: 2d70579311f32bbd72f4b591291ca52a3d32a5d49c3b84136c731d967dbc7ff0
 Depiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.html
 SileoDepiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.json
-Icon: https://iamjhe08.github.io/repo/CydiaIcon.png
+Icon: https://iamjhe08.github.io/repo/icons/com.t4mag0.safarimodernizer-512.png
 
 Package: com.t4mag0.safarimodernizer
-Name: SafariModernizer
+Name: Safari Modernizer
 Description: Makes newer websites work and look modern in Safari on iOS 15, 16 and 17. Adds modern JavaScript and web features, rewrites modern CSS, runs sites that need import maps, and identifies as a current Safari so sites send their modern pages. Configure it in Settings > SafariModernizer: pick which sites and apps it covers, the browser ID, and which fixes run.
 Maintainer: T4MAG0
 Author: T4MAG0
@@ -127,10 +127,10 @@ SHA1: 6ac7a780ce931e9f52923f184bea08868b90060e
 SHA256: 10cf6a5554ba6de51e52c33d1b238c507b9879a016f578dd9d92711614582d9f
 Depiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.html
 SileoDepiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.json
-Icon: https://iamjhe08.github.io/repo/CydiaIcon.png
+Icon: https://iamjhe08.github.io/repo/icons/com.t4mag0.safarimodernizer-512.png
 
 Package: com.t4mag0.safarimodernizer
-Name: SafariModernizer
+Name: Safari Modernizer
 Description: Makes newer websites work and look modern in Safari on iOS 15, 16 and 17. Adds modern JavaScript and web features, rewrites modern CSS, runs sites that need import maps, and identifies as a current Safari so sites send their modern pages. Configure it in Settings > SafariModernizer: pick which sites and apps it covers, the browser ID, and which fixes run.
 Maintainer: T4MAG0
 Author: T4MAG0
@@ -146,10 +146,10 @@ SHA1: 1895f0ff34df04eaf1ba114ad177f6b90b5b9ccf
 SHA256: d1a8c80ca7925b1c204d05ef4b222ce28bfe9ce8bfc7b7bac1455cb634124af4
 Depiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.html
 SileoDepiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.json
-Icon: https://iamjhe08.github.io/repo/CydiaIcon.png
+Icon: https://iamjhe08.github.io/repo/icons/com.t4mag0.safarimodernizer-512.png
 
 Package: com.t4mag0.safarimodernizer
-Name: SafariModernizer
+Name: Safari Modernizer
 Version: 2.0.0
 Architecture: iphoneos-arm64e
 Description: Makes newer websites work and look modern in Safari on iOS 15, 16 and 17. Adds modern JavaScript and web features, rewrites modern CSS, runs sites that need import maps, and identifies as a current Safari so sites send their modern pages. Configure it in Settings > SafariModernizer: pick which sites and apps it covers, the browser ID, and which fixes run.
@@ -164,7 +164,7 @@ SHA1: 4ca6562494203d253ad20936bef2515b2a119baa
 SHA256: b8bd341711519e9f549556ee4aa913460ef8f72ea3c3c12a36045001b1c2cb08
 Depiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.html
 SileoDepiction: https://iamjhe08.github.io/repo/depictions/com.t4mag0.safarimodernizer.json
-Icon: https://iamjhe08.github.io/repo/CydiaIcon.png
+Icon: https://iamjhe08.github.io/repo/icons/com.t4mag0.safarimodernizer-512.png
 
 Package: com.t4mag0.vidgrab
 Name: VidGrab
